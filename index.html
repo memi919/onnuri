@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- 두번째 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="css/index.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- 두번째 -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+
+    <script src="js/index.js"></script>
+</head>
+
+<body>
+    <header>
+        <nav class="navmenu">
+            <div class="toplogo"><img src="image/logo.jpg" alt="logo"></div>
+            <div class="menubg"></div>
+            <ul class="menuB">
+                <li><a href="#">농축산</a>
+                    <ul>
+                        <li class="section-title">농산</li>
+                        <li><a href="#">곡류/견과</a></li>
+                        <li><a href="#">과일/채소/곶감</a></li>
+                        <li class="section-title">축산</li>
+                        <li><a href="#">소고기</a></li>
+                        <li><a href="#">돼지고기</a></li>
+                        <li><a href="#">닭/오리</a></li>
+                        <li><a href="#">양/기타</a></li>
+
+                        <li class="section-title">수산</li>
+                        <li class="medium">국내산
+                            <ul class="submenu">
+                                <li><a href="#">생산/해산물</a></li>
+                                <li><a href="#">건어물/해조류</a></li>
+                            </ul>
+                        </li>
+                        <li class="medium">
+                            수입산
+                            <ul class="submenu">
+                                <li><a href="#">생산/해산물</a></li>
+                                <li><a href="#">건어물/해조류</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="#">즉석 가공식품</a>
+                    <ul>
+                        <li class="section-title">반찬</li>
+                        <li><a href="#">김치</a></li>
+                        <li><a href="#">젖갈/반찬</a></li>
+                        <li><a href="#">조미/장류</a></li>
+                        <li><a href="#">밀키트/간편식</a></li>
+                        <li class="section-title">간식</li>
+                        <li><a href="#">차/음료</a></li>
+                        <li><a href="#">과자</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">건강식품</a>
+                    <ul>
+                        <li class="section-title">건강</li>
+                        <li><a href="#">홍삼/인삼/꿀</a></li>
+                        <li><a href="#">영양제/건강즙</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">생활 가전</a>
+                    <ul>
+                        <li class="section-title">생활용품</li>
+                        <li><a href="#">청소용품</a></li>
+                        <li><a href="#">조리용품</a></li>
+                        <li><a href="#">가구 및 인테리어</a></li>
+                        <li class="section-title">디지털</li>
+                        <li><a href="#">청소/건강가전</a></li>
+                        <li><a href="#">계절가전</a></li>
+                        <li><a href="#">가구 및 인테리어</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">생활취미</a>
+                    <ul>
+                        <li class="section-title">뷰티/의류</li>
+                        <li><a href="#">헤이/바디/뷰티</a></li>
+                        <li><a href="#">의류/잡화</a></li>
+                        <li class="section-title">취미/애완</li>
+                        <li><a href="#">반려용품</a></li>
+                        <li><a href="#">차량용품</a></li>
+                        <li><a href="#">스포츠 레저 용품</a></li>
+                        <li><a href="#">도서/문구/기타</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">테마전</a>
+                    <ul>
+                        <li class="section-title">온누리5일장</li>
+                        <li><a href="#">기획전</a></li>
+                        <li><a href="#">수산대전 상품권</a></li>
+                    </ul>
+                </li>
+            </ul>
+            <ul>
+                <li>
+                    <input type="text" placeholder="검색어를 입력하세요" class="search-input" />
+                    <button type="submit" class="search-button"><img src="image/icon/찾기.png" alt="돋보기검색">
+                    </button>
+
+                </li>
+            </ul>
+            <div class="icon">
+                <div class="icon1"><img src="image/icon/free-icon-users.png" alt="마이페이지"></div>
+                <div class="icon2"><img src="image/icon/free-icon-shopping-14910863.png" alt="장바구니"></div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- swiper -->
+    <main>
+        <div class="swiper onnuri">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="image/01.jpeg" alt="배너01"></div>
+                <div class="swiper-slide"><img src="image/02.jpeg" alt="배너02"></div>
+                <div class="swiper-slide"><img src="image/03.jpeg"alt="배너03"></div>
+                <div class="swiper-slide"><img src="image/04.png" alt="배너04"></div>
+                <div class="swiper-slide"><img src="image/05.jpeg" alt="배너05"></div>
+                <div class="swiper-slide"><img src="image/06.jpeg" alt="배너06"></div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+        <!-- 슬라이더 끝!!!!!!!!!!!!!!!!!!!!!!! -->
+    </main>
+
+
+    <div class="category-section">
+        <div class="category-grid">
+            <a href="#" class="category-item">
+                <div class="icon-wrapper">
+                    <img src="image/icon/icon01-sale.png" alt="세일">
+                </div>
+                <div class="category-text">농축산30%</div>
+            </a>
+
+            <a href="#" class="category-item">
+                <div class="icon-wrapper">
+                    <img src="image/icon/icon02-coupon.png" alt="쿠폰">
+                </div>
+                <div class="category-text">온판딜30%</div>
+            </a>
+
+            <a href="#" class="category-item">
+                <div class="icon-wrapper">
+                    <img src="image/icon/icon03-destination-854996.png" alt="신상품 제품">
+                </div>
+                <div class="category-text">지역관</div>
+            </a>
+
+            <a href="#" class="category-item">
+                <div class="icon-wrapper">
+                    <img src="image/icon/street-market-8398648.png" alt="테마전">
+                </div>
+                <div class="category-text">테마전</div>
+            </a>
+
+            <a href="#" class="category-item">
+                <div class="icon-wrapper">
+                    <img src="image/icon/icon04-fish.png" alt="브랜드관">
+                </div>
+                <div class="category-text">수산대전상품권</div>
+            </a>
+
+            <a href="#" class="category-item">
+                <div class="icon-wrapper">
+                    <img src="image/icon/icon05-microphone.png" alt="On-Air">
+                </div>
+                <div class="category-text">지역전시회LIVE</div>
+            </a>
+        </div>
+
+
+        <div class="ranking-wrap">
+            <!-- 왼쪽 소개 영역 -->
+            <div class="ranking-left">
+                <h2>Onnuri<br>Ranking</h2>
+                <p>가장 많이<br>구입한 상품들입니다.</p>
+                <a href="#">Best 더보기 ></a>
+            </div>
+
+            <!-- 상품 리스트 -->
+            <ul class="ranking-list">
+                <li class="ranking-item">
+                    <span class="num">01</span>
+                    <img src="image/떡.jpeg" alt="떡">
+                    <p class="brand">[시루본떡][놀라운 토요일 6시내고향 출연]</p>
+                    <h4 class="prd">한끼찰떡 영양찰떡 호박찰떡 밥알쑥찹쌀떡 외 식사대용 간식</h4>
+                    <p class="pri">
+                        16,000원
+                    </p>
+                </li>
+
+                <li class="ranking-item">
+                    <span class="num">02</span>
+                    <img src="image/생들기름.jpg" alt="생들기름">
+                    <p class="brand">[상림원]</p>
+                    <h4 class="prd">무농약들깨로 만든 생들기름 250ml</h4>
+                    <p class="pri">28,800원</p>
+                </li>
+
+                <li class="ranking-item">
+                    <span class="num">03</span>
+                    <img src="image/아이스홍시.jpg" alt="아이스홍시">
+                    <p class="brand">[굿씨드]</p>
+                    <h4 class="prd">달콤한 간편디저트 청도 아이스홍시(컵) 80g </h4>
+                    <p class="pri">14,900원</p>
+                </li>
+
+                <li class="ranking-item">
+                    <span class="num">04</span>
+                    <img src="image/고기만두.jpg" alt="고기만두">
+                    <p class="brand"></p>
+                    <h4 class="prd">간편한끼 쫀득한 투명 고기/김치/새우만두440g</h4>
+                    <p class="pri">16,000원</p>
+                </li>
+
+                <li class="ranking-item">
+                    <span class="num">05</span>
+                    <img src="image/양념 돼지갈비.jpeg" alt="양념돼지갈비">
+                    <p class="brand">[한땀푸드]</p>
+                    <h4 class="prd">한돈 양념 수제 돼지갈비 1.6kg/3.2kg [선물세트]</h4>
+                    <p class="pri">33,500원</p>
+                </li>
+
+                <li class="ranking-item">
+                    <span class="num">06</span>
+                    <img src="image/락앤락.jfif" alt="락앤락">
+                    <p class="brand">[락앤락]</p>
+                    <h4 class="prd">비스프리 모듈러 플러스 6종 세트 (트라이탄 밀폐용기)</h4>
+                    <p class="pri">29,400원</p>
+                </li>
+                <li class="ranking-item">
+                    <span class="num">07</span>
+                    <img src="image/강아지 이동가방.jfif" alt="강아지이동가방">
+                    <p class="brand">[스타몽마켓]</p>
+                    <h4 class="prd">리카리카 뉴시즌 리카백 강아지 이동가방 풀세트 3컬러</h4>
+                    <p class="pri">164,000원</p>
+                </li>
+                <li class="ranking-item">
+                    <span class="num">08</span>
+                    <img src="image/도라지즙.png" alt="떡">
+                    <p class="brand">[농업회사법인 유한회사 농사지음]</p>
+                    <h4 class="prd">햇살듬뿍 도라지배즙 100포</h4>
+                    <p class="pri">29,000원</p>
+                </li>
+
+            </ul>
+        </div>
+
+        <div class="keyword-wrap">
+            <h1>이번달 인기 키워드</h1>
+
+            <div class="keywords-section">
+                <div class="keywords-container">
+                    <span class="keyword light-blue">상품권</span>
+                    <span class="keyword soft-blue">오일장</span>
+                    <span class="keyword medium-blue">단독특가</span>
+                    <span class="keyword deep-blue">고구마</span>
+                    <span class="keyword navy-blue">감자</span>
+                    <span class="keyword dark-blue">한우</span>
+                    <span class="keyword light-blue">삽겹살</span>
+                    <span class="keyword soft-blue">고기</span>
+                    <span class="keyword medium-blue">복날</span>
+                    <span class="keyword deep-blue">타임세일</span>
+                    <span class="keyword navy-blue">고등어</span>
+                    <span class="keyword dark-blue">수박</span>
+                    <span class="keyword light-blue">냉면</span>
+                    <span class="keyword soft-blue">여름</span>
+                    <span class="keyword medium-blue">삼계탕</span>
+                    <span class="keyword deep-blue">지역별미</span>
+                    <span class="keyword navy-blue">갈치</span>
+                    <span class="keyword dark-blue">반찬</span>
+                    <span class="keyword light-blue">김치</span>
+                    <span class="keyword soft-blue">베스트</span>
+                    <span class="keyword medium-blue">양배추</span>
+                    <span class="keyword deep-blue">온누리상품권</span>
+                    <span class="keyword navy-blue">간편식</span>
+                </div>
+            </div>
+
+            <div class="search-container2">
+                <!-- <label class="search-label">Search</label> -->
+                <input type="text" class="search-input2" placeholder="검색어를 입력하세요">
+            </div>
+        </div>
+
+        <section class="md-pick">
+            <div class="inner-cont">
+                <div class="left-info">
+                    <h2>신규상인</h2>
+                    <p class="desc">온누리팀이 자신있게 추천합니다</p>
+                    <ul class="tag-list">
+                        <li>#BEST 100</li>
+                        <li>#BEST WISH</li>
+                        <li>#NEW BEST</li>
+                    </ul>
+                </div>
+                <div class="right-items">
+                    <ul class="product-list">
+                        <li class="product-item">
+                            <div class="swiper newmarket">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide"><img src="image/꽃담청.jpg" alt="꽃담청자몽" />
+                                        <p class="title">[Sanrio] 꽃담청 세트 (5종)</p>
+                                        <p class="price">12,600원</p>
+                                    </div>
+                                    <div class="swiper-slide"><img src="image/쌀.jpg" alt="상품1" />
+                                        <p class="title">[대우미곡][백년가게] 24년 햅쌀 맑은공기쌀내음 20kg</p>
+                                        <p class="price">63,000d원</p>
+                                    </div>
+                                    <div class="swiper-slide"><img src="image/꽃담청.jpg" alt="꽃담청자몽" />
+                                        <p class="title">[Sanrio] 꽃담청 세트 (5종)</p>
+                                        <p class="price"><span class="discount">43%</span> 12,600</p>
+                                    </div>
+                                    <div class="swiper-slide"><img src="image/사과즙.jfif" alt="사과즙" />
+                                        <p class="title">[미호유통]★특가★국내산100% 옥삐골 사과즙 100ml×90포+10포 증정!</p>
+                                        <p class="price">33,500</p>
+                                    </div>
+                                    <div class="swiper-slide"><img src="image/복숭아.png" alt=" 복숭아" />
+                                        <p class="title">[25년첫수확]천도/망고/황도/딱딱이 복숭아 1~5kg</p>
+                                        <p class="price"> 11,000</p>
+                                    </div>
+                                    <div class="swiper-slide"><img src="image/담양댓잎양념구이.png" alt="담양댓잎양념구이" />
+                                        <p class="title">[인천축산물백화점]무료배송가 담양댓잎양념구이 3kg(10대)</p>
+                                        <p class="price">28,000</p>
+                                    </div>
+                                    <div class="swiper-slide"><img src="image/옥수수.jpeg" alt="옥수수" />
+                                        <p class="title">남도 곡성 미흑찰옥수수 특상 10입 20입 30입</p>
+                                        <p class="price">11,000</p>
+                                    </div>
+                                                             </div>
+                            </div>
+                            <div class="swiper-button-next"></div>
+                            <div class="swiper-button-prev"></div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+  
+        <!-- 온누리 톡톡 -->
+
+        <div class="market-news-section">
+            <div class="section-header">
+                <h1 class="section-title">시장소식</h1>
+                <p class="section-subtitle">전국 곳곳의 기자단이 대한민국의 전통시장 및 오일장에 대한 생생한 정보와 특별한 소식 및 이벤트를 전해 드립니다.</p>
+            </div>
+
+            <div class="news-container">
+                <!-- 첫 번째 행 -->
+                <div class="news-row">
+                    <div class="news-item">
+                        <img src="image/연서시장.jfif" alt="연서시장" class="news-image">
+                        <div class="news-overlay">
+                            <p class="news-title">맛있는 먹거리가 생각날 때! '연서시장'을 가보자~!</p>
+                        </div>
+                    </div>
+
+                    <div class="news-item">
+                        <img src="image/시장/다시시장.jpg" alt="서울 전통시장"
+                            class="news-image">
+                        <div class="news-overlay">
+                            <p class="news-title">[먹거리] 서울 서쪽 전통시장에서 표창으로 안전하게 신에서 아삭 맛차 맛...</p>
+                        </div>
+                        <div class="market-tag">다시장</div>
+                    </div>
+
+                    <div class="news-item">
+                        <img src="image/시장/후평시장.jpg" alt="춘천 후평시장"
+                            class="news-image">
+                        <div class="news-overlay">
+                            <p class="news-title">[먹거리] 강원 마음이 따듯해지는 시장, 춘천후평시장의 포장 먹거리 후벼시장</p>
+                        </div>
+                        <div class="market-tag">다시장</div>
+                    </div>
+
+                    <div class="news-item">
+                        <img src="image/시장/다시시장03.jpg" alt="서울 코로나19"
+                            class="news-image">
+                        <div class="news-overlay">
+                            <p class="news-title">[먹거리] 서울 코로나19로 인해 극 해야하는 온실한 기쁨, 안전하게 데이크아...</p>
+                        </div>
+                        <div class="market-tag">다시장</div>
+                    </div>
+                </div>
+
+                <!-- 두 번째 행 -->
+                <div class="news-row">
+                    <div class="news-item">
+                        <img src="image/시장/우림시장.jpg" alt="우림시장"
+                            class="news-image">
+                        <div class="news-overlay">
+                            <p class="news-title">[전통시장 기자단] 카트도 있고 배달도 되는 편리한 방우동 우림시장</p>
+                        </div>
+                        <div class="market-tag">우림시장</div>
+                    </div>
+
+                    <div class="news-item">
+                        <img src="image/시장/남대문시장.jpg" alt="남대문시장"
+                            class="news-image">
+                        <div class="news-overlay">
+                            <p class="news-title">[전통시장 기자단] 출동! 남대문시장 점검!</p>
+                        </div>
+                        <div class="market-tag">남대문시장</div>
+                    </div>
+
+                    <div class="news-item">
+                        <img src="image/시장/망원시장.jpg" alt="한인시장"
+                            class="news-image">
+                        <div class="news-overlay">
+                            <p class="news-title">[전통시장 기자단] 불거리 먹거리가 가득한 한인시장으로 같이 가보실까요?</p>
+                        </div>
+                        <div class="market-tag">한인시장</div>
+                    </div>
+
+                    <div class="news-item">
+                        <img src="image/시장/문경중앙시장.png" alt="문경중앙시장"
+                            class="news-image">
+                        <div class="news-overlay">
+                            <p class="news-title">[전통시장 기자단] 안전이 최우선! 문경중앙시장 안전지도 확인하세요!</p>
+                        </div>
+                        <div class="market-tag">문경중앙시장</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script>
+            var swiper = new Swiper(".onnuri", {
+                cssMode: true,
+                navigation: {
+                    nextEl: ".swiper-button-next",
+                    prevEl: ".swiper-button-prev",
+                },
+                   mousewheel: true,
+                keyboard: true,
+                autoplay: true,
+                loop: true,
+            });
+        </script>
+
+
+        <script>
+            var swiper2 = new Swiper(".newmarket", {
+                autoplay: true,
+                slidesPerView: 5,
+                spaceBetween: 20,
+                loop: true,
+                pagination: {
+                    el: ".swiper-pagination",
+                    clickable: true,
+                },
+                navigation: {
+                    nextEl: ".swiper-button-next",
+                    prevEl: ".swiper-button-prev",
+                },
+            });
+        </script>
+
+
+        <footer class="footer">
+            <div class="footer-container">
+
+                <!-- 상단 링크 -->
+                <div class="footer-links">
+                    <a href="#">개인정보처리방침</a>
+                    <a href="#">이용약관</a>
+                    <a href="#">이메일 무단수집거부</a>
+                    <a href="#">불편사항신고센터</a>
+                    <a href="#">서비스의체소개</a>
+                    <a href="#">전자거래분쟁조정위원회</a>
+                </div>
+
+                           <div class="footer-main">
+
+                    <!-- 왼쪽: 회사 정보 -->
+                    <div class="footer-company">
+                        <strong>(주)현대이제헬</strong><br>
+                        서울시 서대문구 충정로 23 충정빌딩 9,10층<br>
+                        사업자등록번호: 101-81-90575 |
+                        통신판매업신고: 2022-서울서대문-1450호<br>
+                        건강기능식품 판매 영업신고: 서대문구 제 80025호
+
+                        <!-- 인증 마크 -->
+                        <div class="footer-certifications">
+                            <img src="image/ssl.png" alt="SSL 인증">
+                            <img src="image/mark_isms.gif" alt="ISMS 인증">
+                            <img src="image/mark_iso27001.gif" alt="ISMS 인증">
+                        </div>
+                    </div>
+
+                    <!-- 오른쪽: 구매안전 서비스 -->
+                    <div class="footer-service">
+                        <strong>구매안전서비스 (채무지급보증)</strong>
+                        <button>서비스 가입 확인</button>
+                        <p>
+                            당사는 기업은행과 채무지급보증 계약을 체결하여<br>
+                            5만원 이상 현금 등으로 결제한 금액에 대해 안전거래를 보장하고 있습니다.
+                        </p>
+                        <div class="footer-buttons">
+                            <button>입금/제품 문의</button>
+                            <button>입금 확인처리 신청</button>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </footer>
+
+
+</body>
+
+</html>
